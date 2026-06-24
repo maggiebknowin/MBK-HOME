@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Magic Mantra Mugs</title>
+  <meta name="description" content="Questions about your order, shipping, or a mantra mug collection? Reach out — we read every message." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><text y=%2224%22 font-size=%2226%22>✨</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="sparkle">✨</span> Magic Mantra Mugs</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-pill" type="button" aria-label="View cart">🛍️ <span class="cart-count">0</span></button>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="container" style="text-align:center;">
+        <span class="eyebrow">We're Here to Help</span>
+        <h1>Get in Touch</h1>
+        <p style="max-width:520px;margin:0 auto;">Questions about an order, a mantra request, or a wholesale inquiry? Send us a note — we read every single message.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <div>
+          <h2>Send a Message</h2>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+              <span class="field-error" data-error-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="field-error" data-error-for="email"></span>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+              <span class="field-error" data-error-for="message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="justify-self:start;">Send Message</button>
+            <p id="contact-success" style="display:none; color:#3f9461; font-weight:700;">✨ Thank you! Your message has been received.</p>
+            <p class="form-note">This is a front-end demo form — no message is actually transmitted yet, and no order/account data is collected.</p>
+          </form>
+        </div>
+
+        <div>
+          <div class="contact-info-card reveal">
+            <h3>📍 Studio</h3>
+            <p>482 Willow Creek Lane<br />Asheville, NC 28801</p>
+          </div>
+          <div class="contact-info-card reveal">
+            <h3>✉️ Email</h3>
+            <p>hello@magicmantramugs.example</p>
+          </div>
+          <div class="contact-info-card reveal">
+            <h3>⏰ Hours</h3>
+            <p>Monday–Friday, 9am–5pm ET<br />We typically reply within 1 business day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list" style="max-width:720px;margin:0 auto;">
+          <div class="faq-item open">
+            <div class="faq-question"><span>How does the color-changing magic work?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer">Each mug is coated in a heat-reactive glaze. When you add a hot liquid (above ~105°F / 40°C), the outer layer becomes translucent and reveals the gradient and mantra underneath. It resets as the mug cools.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question"><span>Is it microwave and dishwasher safe?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer">Yes — every mug is dishwasher and microwave safe. For best long-term results and the most vivid reveal, we recommend hand washing.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question"><span>How long does shipping take?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer">Orders ship within 2 business days. Standard delivery takes 3–7 business days within the US; international timelines vary by destination.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question"><span>What's your return policy?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer">We accept returns on unused, unbroken mugs within 30 days of delivery. Reach out via the form above and we'll send a prepaid return label.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question"><span>Do you offer custom mantras?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer">We do! For orders of 24+ units, we can work with you on a custom mantra and color palette for events, teams, or retail partnerships.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">✨ Magic Mantra Mugs</div>
+          <p>Heat-reveal mugs designed to turn your daily coffee ritual into a moment of intention.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Pinterest">PT</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">All Mugs</a></li>
+            <li><a href="shop.html">Signature Collection</a></li>
+            <li><a href="shop.html">Gift Sets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="contact.html">Shipping</a></li>
+            <li><a href="contact.html">Returns</a></li>
+            <li><a href="contact.html">Care Instructions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Magic Mantra Mugs. All rights reserved. Made with intention.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
