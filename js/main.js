@@ -23,28 +23,33 @@ function initNavToggle() {
   });
 }
 
-// Cart (in-memory demo only — no backend/checkout)
+// Buy buttons — each opens that product's checkout link from js/payment-links.js
 
-const CART_KEY = "mmm_cart_count";
-
-function getCartCount() {
-  return Number(sessionStorage.getItem(CART_KEY) || 0);
-}
-
-function setCartCount(n) {
-  sessionStorage.setItem(CART_KEY, String(n));
-  document.querySelectorAll(".cart-count").forEach((el) => (el.textContent = n));
+function getPaymentLink(product) {
+  const links = window.PAYMENT_LINKS || {};
+  const url = (links[product] || "").trim();
+  return /^https:\/\//.test(url) ? url : "";
 }
 
 function initCart() {
-  setCartCount(getCartCount());
-
   document.querySelectorAll(".add-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const name = btn.dataset.product || "Mug";
-      setCartCount(getCartCount() + 1);
-      showToast(`✨ "${name}" added to your cart`);
-    });
+    const name = btn.dataset.product || "Mug";
+    const url = getPaymentLink(name);
+
+    if (url) {
+      btn.textContent = "Buy Now";
+      btn.setAttribute("aria-label", `Buy ${name} (opens secure checkout)`);
+      btn.addEventListener("click", () => {
+        window.location.href = url;
+      });
+    } else {
+      btn.textContent = "Coming Soon";
+      btn.classList.add("coming-soon");
+      btn.setAttribute("aria-label", `${name}, coming soon`);
+      btn.addEventListener("click", () => {
+        showToast(`✨ "${name}" is almost here. Checkout opens soon!`);
+      });
+    }
   });
 }
 

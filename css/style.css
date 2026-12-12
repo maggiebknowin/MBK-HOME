@@ -868,3 +868,14 @@ section {
   .footer-grid { grid-template-columns: 1fr; text-align: center; }
   .footer-social { justify-content: center; }
 }
+
+/* Buy buttons without a checkout link yet */
+
+.add-btn.coming-soon {
+  background: var(--color-ink);
+  opacity: 0.75;
+}
+
+a.cart-pill {
+  text-decoration: none;
+}
